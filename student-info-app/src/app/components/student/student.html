@@ -1,0 +1,34 @@
+<div class="student-card" [style.borderTopColor]="cardBorderColor">
+  <div class="profile-section">
+    <!-- Property Binding for src -->
+    <img [src]="profileImage" alt="Profile" class="profile-img">
+    <h2>{{ student.name }}</h2>
+    <span class="badge">Student</span>
+  </div>
+
+  <div class="details-section">
+    <div class="detail-item">
+      <span class="icon">📧</span>
+      <div class="text-group">
+        <label>Email Address</label>
+        <p>{{ student.email }}</p>
+      </div>
+    </div>
+
+    <div class="detail-item">
+      <span class="icon">📚</span>
+      <div class="text-group">
+        <label>Current Course</label>
+        <p>{{ student.course }}</p>
+      </div>
+    </div>
+
+    <div class="detail-item">
+      <span class="icon">📱</span>
+      <div class="text-group">
+        <label>Mobile Number</label>
+        <p>{{ student.mobile }}</p>
+      </div>
+    </div>
+  </div>
+</div>

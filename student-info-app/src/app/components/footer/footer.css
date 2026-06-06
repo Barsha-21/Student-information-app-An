@@ -1,0 +1,25 @@
+.main-footer {
+  background-color: #f1f5f9;
+  padding: 2rem 1rem;
+  text-align: center;
+  color: var(--text-muted);
+  border-top: 1px solid #e2e8f0;
+  margin-top: auto;
+}
+
+.main-footer p {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.footer-links {
+  font-size: 0.875rem;
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
